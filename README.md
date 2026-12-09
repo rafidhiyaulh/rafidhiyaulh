@@ -5,7 +5,6 @@ Data Engineer Officer at **PT Indosat Tbk**, ITB graduate.
 
 ## Selected Projects
 - **[PERISAI](https://github.com/rafidhiyaulh/perisai)**, 1st Place, BPJS Kesehatan Healthkathon 2026: claims fraud triage for BPJS verifiers. A hospital-blind model (AUC 0.81) finds 6.3× more problem claims than random checks on 195K claims, with a guarded 10-agent LLM pipeline and RAG.
-- **Catto**: LangGraph multi-agent pipeline that researches, fact-checks (RAG), voices and animates science explainers for [@cattobrain](https://www.youtube.com/@cattobrain).
 - **[Simutrade](https://github.com/simutrade-app)**, Top 10 Asia-Pacific, Google APAC Solutions Challenge 2025: AI trade simulator for SMEs, pitched at Asian Development Bank HQ.
 
 ## Research
